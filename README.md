@@ -33,7 +33,7 @@ const techStack = {
 - **Multi-Language Automation**: English/Italian business process automation for international markets
 
 ### 📫 Let's Connect
-- **Email**: ivan.cosentino.cos@gmail.com
+- **Email**:cosentino.off@gmail.com
 - **Location**: Alto Adige, Italy (Open to remote/international opportunities)
 - **Languages**: 🇮🇹 Italian (Native), 🇬🇧 English (Fluent), 🇩🇪 German (Conversational)
 
